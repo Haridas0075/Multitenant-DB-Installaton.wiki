@@ -1,4 +1,22 @@
 Welcome to the Multitenant-DB-Installaton wiki!
+***
+
+
+> **Multitenant and ASM Relationship**
+
+> **ASM and Multitenant architecture work together, but they solve different problems:**
+
+> **ASM manages storage**
+> **Multitenant manages database architecture In a multitenant environment, ASM is the storage layer used by the Container Database (CDB) and all Pluggable Databases (PDBs).**
+
+> **High-Level Architecture**
+> **ASM Disk Groups**
+>       **↓**
+> **Container Database (CDB)**
+>       **↓**
+> **PDB1     PDB2     PDB3**
+> **ASM stores all physical database files**
+> **CDB and PDBs share the same ASM-managed storage**
 
 
 Step 1. Unzip the database file to /u01/app/oracle/product/19.0.0/dbhome_1 location.
